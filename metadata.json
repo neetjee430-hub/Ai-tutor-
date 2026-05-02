@@ -1,0 +1,12 @@
+{
+  "name": "NCERT Method-Matched Tutor",
+  "description": "An AI tutor for Grade 12 students that solves questions using official NCERT step-by-step methods, avoiding short tricks.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Recognition",
+    "Educational Tutoring",
+    "Step-by-Step Problem Solving"
+  ]
+}
